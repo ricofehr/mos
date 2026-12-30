@@ -16,7 +16,7 @@
 
 ## 4. Live check
 
-- [ ] 4.1 Once the `yakir-mos` scale set exists: `Ansible Lint` runs on a `yakir-mos` runner pod and passes
+- [x] 4.1 Once the `yakir-mos` scale set exists: `Ansible Lint` runs on a `yakir-mos` runner pod and passes Done: on PR #1, both runs passed on `yakir-mos` runner pods (e.g. `yakir-mos-runner-gt7c9`); the log shows Galaxy failing, the GitHub fallback and profile `production` passing.
 
 ## 5. Follow-ups asked during review
 
