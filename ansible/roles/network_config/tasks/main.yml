@@ -27,7 +27,7 @@
 
 - name: Add route for openstack external network
   become: true
-  when: network_is_openstack_route_needed | bool
+  when: network_config_is_openstack_route_needed | bool
   ansible.builtin.template:
     src: templates/openstack-route.j2
     dest: /usr/local/bin/openstack-route
@@ -35,7 +35,7 @@
 
 - name: Ensure route is added at each reboot
   become: true
-  when: network_is_openstack_route_needed | bool
+  when: network_config_is_openstack_route_needed | bool
   ansible.builtin.cron:
     name: "route for openstack external network"
     job: "/usr/local/bin/./openstack-route"

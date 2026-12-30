@@ -1,6 +1,6 @@
 ---
 
-k8s_deploy: "{{ global_k8s_deploy }}"
+k8s_deploy_enabled: "{{ global_k8s_deploy }}"
 
 k8s_deploy_logs_folder: "{{ ansible_env.HOME }}/logs"
 k8s_deploy_haproxy_ssl_crt_content: "{{ hostvars[groups['infras'][0]]['os_postinstall_haproxy_ssl_crt'].content }}"
