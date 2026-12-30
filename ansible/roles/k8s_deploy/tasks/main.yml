@@ -64,7 +64,7 @@
     k8s_deploy_mirror_registry: "-m {{ k8s_deploy_mirror_registry }}"
 
 - name: Debug k8s deploy cmd
-  when: k8s_deploy == "1"
+  when: k8s_deploy_enabled == "1"
   ansible.builtin.copy:
     content: >
       ./deploy-to-openstack -o {{ k8s_deploy_ubuntu_os_img }} -s {{ k8s_deploy_sizing }}
@@ -76,7 +76,7 @@
     mode: '0600'
 
 - name: Deploy k8s
-  when: k8s_deploy == "1"
+  when: k8s_deploy_enabled == "1"
   ansible.builtin.command: |
     ./deploy-to-openstack -o {{ k8s_deploy_ubuntu_os_img }} -s {{ k8s_deploy_sizing }} \
     -net {{ k8s_deploy_os_private_network_id }} -snet {{ k8s_deploy_os_private_subnetwork_id }} \

@@ -9,7 +9,7 @@ network_config_pkgs:
   - ntpdate
   - vlan
 
-network_is_openstack_route_needed: false
+network_config_is_openstack_route_needed: false
 
 network_config_block: |
   auto br-vlan
